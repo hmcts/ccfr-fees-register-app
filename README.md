@@ -68,7 +68,7 @@ See Jenkinsfile for the deployment details.
 
 To run the DB migration task locally, run
 
-```./gradlew --no-daemon '-Pdburl=localhost:5432/fees_register' -Pflyway.user=fees_register -Pflyway.password=fees_register migratePostgresDatabase```
+```./gradlew --no-daemon '-Pdburl=localhost:5432/fees_register' -Pflyway.user=fees_register -Pflyway.password={the password} migratePostgresDatabase```
 
 ## Run the application
 To run the application at local developer machine use following command
@@ -87,12 +87,12 @@ or https://test-proxy.fees-register.reform.hmcts.net/swagger-ui.html
 Please add the below environmental variables in .env in ccfr-fees-register-app/.env
 
 ```
-FEE_REGISTER_PASS = fees_register
-OPENID_SPRING_DATASOURCE_PASSWORD = openidm
-IDAM_SPI_FORGEROCK_AM_PASSWORD = Pa55word11
-IDAM_SPI_FORGEROCK_IDM_PASSWORD = openidm-admin
-IDAM_SPI_FORGEROCK_IDM_PIN_DEFAULTPASSWORD = BlaBlaBlackSh33p
-SECURITY_OAUTH2_CLIENT_CLIENTSECRET = password
+FEE_REGISTER_PASS = {the password}
+OPENID_SPRING_DATASOURCE_PASSWORD = {the password}
+IDAM_SPI_FORGEROCK_AM_PASSWORD = {the password}
+IDAM_SPI_FORGEROCK_IDM_PASSWORD = {the password}
+IDAM_SPI_FORGEROCK_IDM_PIN_DEFAULTPASSWORD = {the password}
+SECURITY_OAUTH2_CLIENT_CLIENTSECRET = {the password}
 ```
 Then
 ``` 
